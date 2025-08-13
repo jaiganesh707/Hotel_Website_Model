@@ -1,0 +1,29 @@
+<mat-toolbar color="primary" class="toolbar">
+  <div class="logo-container">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOn42xH6PjEMoHZ8QUbVwtFgSxFXBhcbgfeA&s" alt="Foodie" class="logo" />
+    <span class="app-name">Foodie Delight</span>
+  </div>
+
+  <span class="spacer"></span>
+
+  <!-- Desktop Menu -->
+  <nav class="menu desktop-menu">
+    <a mat-button routerLink="/home">Home</a>
+    <a mat-button routerLink="/menu">Menu</a>
+    <a mat-button routerLink="/offers">Offers</a>
+    <a mat-button routerLink="/contact">Contact</a>
+  </nav>
+
+  <!-- Mobile Menu Icon -->
+  <button mat-icon-button class="mobile-menu" (click)="toggleMenu()">
+    <mat-icon>menu</mat-icon>
+  </button>
+</mat-toolbar>
+
+<!-- Mobile Dropdown -->
+<div *ngIf="isMenuOpen" class="mobile-dropdown">
+  <a mat-button routerLink="/home" (click)="closeMenu()">Home</a>
+  <a mat-button routerLink="/menu" (click)="closeMenu()">Menu</a>
+  <a mat-button routerLink="/offers" (click)="closeMenu()">Offers</a>
+  <a mat-button routerLink="/contact" (click)="closeMenu()">Contact</a>
+</div>

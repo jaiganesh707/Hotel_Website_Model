@@ -1,0 +1,21 @@
+<div class="offers-section">
+  <h2>🍽 Today’s Best Offers</h2>
+  
+  <div class="offers-container">
+    <mat-card *ngFor="let offer of offers" class="offer-card">
+      <img mat-card-image [src]="offer.image" alt="{{offer.name}}">
+      <mat-card-header>
+        <mat-card-title>{{offer.name}}</mat-card-title>
+        <mat-card-subtitle>{{offer.discount}}</mat-card-subtitle>
+      </mat-card-header>
+      <mat-card-content>
+        <p>₹{{offer.price}}</p>
+      </mat-card-content>
+      <mat-card-actions>
+        <button mat-raised-button color="accent" (click)="callToOrder(offer.phone)">
+          📞 Call to Order
+        </button>
+      </mat-card-actions>
+    </mat-card>
+  </div>
+</div>

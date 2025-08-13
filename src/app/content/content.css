@@ -1,0 +1,97 @@
+.home-container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Header & Hero */
+.company-name {
+  font-weight: bold;
+  font-size: 1.5rem;
+}
+
+.spacer {
+  flex: 1 1 auto;
+}
+
+.tagline {
+  font-size: 1rem;
+}
+
+.hero-section {
+  text-align: center;
+  padding: 20px;
+  background: #fff3e0;
+  border-radius: 8px;
+}
+
+.hero-section h1 {
+  margin-bottom: 8px;
+}
+
+/* Info Cards */
+.info-cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.info-cards mat-card {
+  flex: 1;
+  min-width: 250px;
+}
+
+/* Owner Section */
+.owner-card {
+  text-align: center;
+  padding: 10px;
+}
+
+.owner-photo {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  margin: 10px 0;
+  object-fit: cover;
+}
+
+/* Must Try Dishes */
+.section-title {
+  font-size: 1.4rem;
+  font-weight: bold;
+  margin-top: 20px;
+}
+
+.must-try-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.must-try-card {
+  flex: 1;
+  min-width: 250px;
+}
+
+.must-try-card img {
+  height: 150px;
+  object-fit: cover;
+}
+
+/* Reviews */
+.reviews-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.review-card {
+  flex: 1;
+  min-width: 250px;
+}
+
+/* Footer */
+.footer {
+  margin-top: 20px;
+  justify-content: center;
+}

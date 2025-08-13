@@ -1,0 +1,85 @@
+/* Toolbar Styling */
+.toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: linear-gradient(90deg, #ff7043, #ff5722); /* Warm food-inspired gradient */
+  padding: 0 15px;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Logo Container */
+.logo-container {
+  display: flex;
+  align-items: center;
+}
+
+.logo {
+  height: 45px;
+  margin-right: 10px;
+  border-radius: 50%;
+  border: 2px solid white;
+}
+
+.app-name {
+  font-size: 22px;
+  font-weight: bold;
+  color: #fff8e1; /* Cream tone for food vibes */
+  letter-spacing: 1px;
+}
+
+/* Spacer */
+.spacer {
+  flex: 1 1 auto;
+}
+
+/* Desktop Menu */
+.desktop-menu a {
+  color: white;
+  font-weight: 500;
+  margin: 0 8px;
+  transition: 0.3s ease;
+}
+
+.desktop-menu a:hover {
+  color: #ffe0b2; /* Light orange hover */
+  transform: scale(1.05);
+}
+
+/* Mobile Menu Icon */
+.mobile-menu {
+  display: none;
+  color: white;
+}
+
+/* Mobile Dropdown Menu */
+.mobile-dropdown {
+  display: flex;
+  flex-direction: column;
+  background-color: #fff8e1;
+  border-top: 2px solid #ff7043;
+}
+
+.mobile-dropdown a {
+  color: #ff5722;
+  padding: 12px;
+  text-align: left;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.mobile-dropdown a:hover {
+  background-color: #ffe0b2;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .desktop-menu {
+    display: none;
+  }
+
+  .mobile-menu {
+    display: block;
+  }
+}
+

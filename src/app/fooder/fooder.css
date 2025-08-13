@@ -1,0 +1,58 @@
+.footer {
+  background-color: #ff7043; /* Food-themed orange */
+  color: white;
+  padding: 40px 20px 10px;
+  font-family: 'Roboto', sans-serif;
+
+  .footer-content {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    max-width: 1100px;
+    margin: auto;
+  }
+
+  .footer-logo {
+    flex: 1 1 250px;
+    img {
+      width: 60px;
+      border-radius: 50%;
+    }
+    h3 {
+      margin-top: 10px;
+    }
+    p {
+      font-size: 14px;
+      margin-top: 5px;
+    }
+  }
+
+  .footer-links,
+  .footer-contact {
+    flex: 1 1 200px;
+    h4 {
+      margin-bottom: 10px;
+    }
+    a {
+      display: block;
+      color: white;
+      text-decoration: none;
+      margin: 5px 0;
+      font-size: 14px;
+      &:hover {
+        text-decoration: underline;
+      }
+    }
+    p {
+      font-size: 14px;
+    }
+  }
+
+  .footer-bottom {
+    text-align: center;
+    border-top: 1px solid rgba(255, 255, 255, 0.3);
+    margin-top: 20px;
+    padding-top: 10px;
+    font-size: 13px;
+  }
+}

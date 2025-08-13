@@ -1,0 +1,40 @@
+.food-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+.food-card {
+  transition: transform 0.3s, box-shadow 0.3s;
+  cursor: pointer;
+  border-radius: 15px;
+  overflow: hidden;
+
+  img {
+    height: 200px;
+    object-fit: cover;
+  }
+
+  h3 {
+    color: #ff5722; /* Food theme orange */
+    font-weight: bold;
+  }
+
+  p {
+    font-size: 14px;
+    color: #555;
+  }
+
+  button {
+    width: 100%;
+    background-color: #ff5722;
+    color: white;
+    font-weight: bold;
+  }
+
+  &:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+  }
+}

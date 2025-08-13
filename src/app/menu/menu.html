@@ -1,0 +1,12 @@
+<div class="food-container">
+  <mat-card *ngFor="let food of foods" class="food-card" (click)="selectFood(food)">
+    <img mat-card-image [src]="food.image" alt="{{food.name}}">
+    <mat-card-content>
+      <h3>{{ food.name }}</h3>
+      <p>{{ food.description }}</p>
+    </mat-card-content>
+    <mat-card-actions>
+      <button mat-raised-button color="warn">₹{{ food.price }} - Order Now</button>
+    </mat-card-actions>
+  </mat-card>
+</div>
